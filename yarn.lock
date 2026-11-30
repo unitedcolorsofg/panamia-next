@@ -7437,15 +7437,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:26.5.12":
-  version: 26.5.12
-  resolution: "i18next@npm:26.5.12"
+"i18next@npm:27.2.10":
+  version: 27.2.10
+  resolution: "i18next@npm:27.2.10"
   peerDependencies:
     typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/9723eeb9c938a35fa66c555841172de32a51a4216fa2ca3432747bba4bd1644d77301601a16f6f857b842c2b3354128f80dc3608b9059d1be7479b94193ae9b3
+  checksum: 10c0/4430d71b4011f270b4c4fb7824a2fe2f5e91ed769ff2b5e40277927dc5916479941c62f2bcf7628b787771d4e055f54fdafc349e7f639b688af5550a1557f924
   languageName: node
   linkType: hard
 
@@ -9135,7 +9135,7 @@ __metadata:
     fabric: "npm:^7.4.0"
     feed: "npm:^6.0.0"
     husky: "npm:^9.1.7"
-    i18next: "npm:26.5.12"
+    i18next: "npm:27.2.10"
     i18next-browser-languagedetector: "npm:^8.3.1"
     lint-staged: "npm:17.6.1"
     lucide-react: "npm:1.77.0"
