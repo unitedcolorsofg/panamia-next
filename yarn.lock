@@ -551,13 +551,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/cli@npm:^8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/cli@npm:8.6.3"
+"@capacitor/cli@npm:^9.1.1":
+  version: 9.1.1
+  resolution: "@capacitor/cli@npm:9.1.1"
   dependencies:
     "@ionic/cli-framework-output": "npm:^2.2.8"
     "@ionic/utils-subprocess": "npm:^3.0.1"
     "@ionic/utils-terminal": "npm:^2.3.5"
+    agent-cli-detector: "npm:^0.1.7"
     commander: "npm:^12.1.0"
     debug: "npm:^4.4.0"
     env-paths: "npm:^2.2.0"
@@ -576,7 +577,7 @@ __metadata:
   bin:
     cap: bin/capacitor
     capacitor: bin/capacitor
-  checksum: 10c0/db3e498b314ef78ba50438076cc2834ce39591062d80f949839d2e7a702ee6640b69a2d60f3431397c5d11822b4146d4a227d87613778cce8abacb3a57cab9ac
+  checksum: 10c0/2ce54a472b28a5b7d7653994aea31c58b96872e9f16214308a0f0b2cd84bd2f8f241fef7dfbbdea6a21c9683d58a772b9c1096ae898ddc7b551c21256d1eb3e6
   languageName: node
   linkType: hard
 
@@ -4655,6 +4656,15 @@ __metadata:
   version: 7.1.4
   resolution: "agent-base@npm:7.1.4"
   checksum: 10c0/c2c9ab7599692d594b6a161559ada307b7a624fa4c7b03e3afdb5a5e31cd0e53269115b620fcab024c5ac6a6f37fa5eb2e004f076ad30f5f7e6b8b671f7b35fe
+  languageName: node
+  linkType: hard
+
+"agent-cli-detector@npm:^0.1.7":
+  version: 0.1.8
+  resolution: "agent-cli-detector@npm:0.1.8"
+  bin:
+    agent-cli-detector: dist/cli.js
+  checksum: 10c0/1d686317a6f18b1a2849b6da2bd881cebafc7304933019876b0a93686e29921f12f1aa41a4416360ab4a4615e59b370d39fd28501992106eff7e127aebe6853b
   languageName: node
   linkType: hard
 
@@ -8986,7 +8996,7 @@ __metadata:
     "@capacitor/app": "npm:^8.1.2"
     "@capacitor/assets": "npm:^3.0.5"
     "@capacitor/browser": "npm:^8.0.5"
-    "@capacitor/cli": "npm:^8.6.3"
+    "@capacitor/cli": "npm:^9.1.1"
     "@capacitor/core": "npm:^8.6.3"
     "@capacitor/ios": "npm:^8.6.3"
     "@capacitor/network": "npm:^8.0.1"
