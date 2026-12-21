@@ -9105,7 +9105,7 @@ __metadata:
     react-server-dom-webpack: "npm:^19.3.1"
     recharts: "npm:3.11.3"
     sanitize-html: "npm:^2.18.2"
-    stripe: "npm:22.6.2"
+    stripe: "npm:23.4.0"
     tailwind-merge: "npm:^3.7.3"
     tailwindcss: "npm:4.3.5"
     typescript: "npm:^6.0.3"
@@ -10544,15 +10544,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stripe@npm:22.6.2":
-  version: 22.6.2
-  resolution: "stripe@npm:22.6.2"
+"stripe@npm:23.4.0":
+  version: 23.4.0
+  resolution: "stripe@npm:23.4.0"
   peerDependencies:
-    "@types/node": ">=18"
+    "@types/node": ">=20"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/ffc2f74903cc7a95d001b5487c78c1d820af0487ca5283dca0b4215c9771370aa39e43ba264dfb71ad496318f1300dc72b0ca6be576f07e30add3ed099cccd7d
+  checksum: 10c0/a44fb9d362034e61842072a8a51939626d687eb4fb887ceaabc5fffbb5b1c5da6da9a86131c85ee6a4679c8ca0b539083af6934893ce2e18bb76da93773c201d
   languageName: node
   linkType: hard
 
