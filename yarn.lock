@@ -607,12 +607,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/splash-screen@npm:^8.0.2":
-  version: 8.0.2
-  resolution: "@capacitor/splash-screen@npm:8.0.2"
+"@capacitor/splash-screen@npm:^9.0.3":
+  version: 9.0.3
+  resolution: "@capacitor/splash-screen@npm:9.0.3"
   peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/be89d7841bb826647ddccbc12fc289f93b171cb929769a9fbc8396886abc18b42251f0e73c2fb7d54a5a5d2d4060bceacec14ccfea83459e72fba892d8c19ea2
+    "@capacitor/core": ">=9.0.0"
+  checksum: 10c0/c93cfae2e4429aa06e241691213e5c6672799512b52147801ecb6f287491ece8773e10cc1958a74f8290041602e54cb355820d2aee27ae5d7785b7ddea247c5d
   languageName: node
   linkType: hard
 
@@ -9016,7 +9016,7 @@ __metadata:
     "@capacitor/core": "npm:^8.6.3"
     "@capacitor/ios": "npm:^8.6.3"
     "@capacitor/network": "npm:^8.0.1"
-    "@capacitor/splash-screen": "npm:^8.0.2"
+    "@capacitor/splash-screen": "npm:^9.0.3"
     "@capacitor/status-bar": "npm:^8.0.4"
     "@cloudflare/vite-plugin": "npm:1.70.2"
     "@commitlint/cli": "npm:21.3.0"
