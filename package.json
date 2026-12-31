@@ -62,7 +62,7 @@
     "@capacitor/status-bar": "^8.0.4",
     "@ffmpeg/ffmpeg": "^0.13.0",
     "@ffmpeg/util": "^0.13.0",
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^7.0.37",
     "@noble/curves": "^2.5.2",
     "@noble/hashes": "^2.5.1",
     "@paralleldrive/cuid2": "^3.3.0",
