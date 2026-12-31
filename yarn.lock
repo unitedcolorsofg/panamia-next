@@ -599,12 +599,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/network@npm:^8.0.1":
-  version: 8.0.1
-  resolution: "@capacitor/network@npm:8.0.1"
+"@capacitor/network@npm:^9.0.3":
+  version: 9.0.3
+  resolution: "@capacitor/network@npm:9.0.3"
   peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/3eaf5e1e80140e635afc28e02af99ac31ef655e580716179e2f3cb5a508aa9afaca076fc61e453595a3243dc49e0511c06e1126276600403669409648523b3be
+    "@capacitor/core": ">=9.0.0"
+  checksum: 10c0/b78d2a9ad990033a643fd0bdfe7dd470af78ed830cb5f467e99e34ff9fd9d5c4c6d1244a619d77dbf1d2599932881e802b405115fcb511d4ff02a9c0f6cf1393
   languageName: node
   linkType: hard
 
@@ -9020,7 +9020,7 @@ __metadata:
     "@capacitor/cli": "npm:^8.6.3"
     "@capacitor/core": "npm:^8.6.3"
     "@capacitor/ios": "npm:^8.6.3"
-    "@capacitor/network": "npm:^8.0.1"
+    "@capacitor/network": "npm:^9.0.3"
     "@capacitor/splash-screen": "npm:^8.0.2"
     "@capacitor/status-bar": "npm:^8.0.4"
     "@cloudflare/vite-plugin": "npm:1.70.2"
